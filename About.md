@@ -1,0 +1,1 @@
+This website is a wiki about a hypothetical MMO video game. I liked the idea of creating the wiki for a game as a form of documentation so I made one. One day I may even make the game, who knows.
