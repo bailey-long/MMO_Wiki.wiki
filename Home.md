@@ -1,1 +1,1 @@
-Welcome to the MMO_Wiki wiki!
+Welcome to the MMO_Wiki wiki! :)
